@@ -90,6 +90,7 @@ Install provider packages and pass instances into `compute.setConfig`:
 | **Uno** | `UNO_API_KEY` (optional `UNO_REGION`) | Full Linux Firecracker microVMs for agents and builds, US High-end region |
 | **Upstash** | `UPSTASH_BOX_API_KEY` | Ephemeral and persistent sandboxes |
 | **Vercel** | `VERCEL_TOKEN` or `VERCEL_OIDC_TOKEN` | Serverless functions |
+| **Zeish** | `ZEISH_API_KEY`, `ZEISH_TEMPLATE_ID` | Linux microVM sandboxes with streaming commands, memory-preserving pause/resume, snapshots and preview URLs |
 
 ## Configuration
 
@@ -339,6 +340,7 @@ npm install @computesdk/tensorlake       # Tensorlake provider
 npm install @computesdk/uno              # Uno provider
 npm install @computesdk/upstash          # Upstash provider
 npm install @computesdk/vercel           # Vercel provider
+npm install @computesdk/zeish            # Zeish provider
 ```
 
 You can also use a provider's callable form directly, bypassing `compute.setConfig`:
@@ -413,6 +415,7 @@ See individual provider READMEs for details:
 - **[@computesdk/uno](./packages/uno)** - Full Linux Firecracker microVMs (systemd, apt, sudo) for agents and builds, with a US High-end region
 - **[@computesdk/upstash](./packages/upstash)** - Ephemeral and persistent sandboxes
 - **[@computesdk/vercel](./packages/vercel)** - Serverless functions
+- **[@computesdk/zeish](./packages/zeish)** - Linux microVM sandboxes with streaming commands, memory-preserving pause/resume, snapshots and preview URLs
 
 ## Building Custom Providers
 
